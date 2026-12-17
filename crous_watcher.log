@@ -87234,3 +87234,29 @@
 [2026-12-17 00:23:54] ⚠️  Requête échouée (tentative 3/3) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/. Nouvelle tentative dans 8s.
 [2026-12-17 00:24:02] ❌ Redécouverte automatique impossible non plus : Échec définitif après 3 tentatives sur https://trouverunlogement.lescrous.fr/: 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/
 [2026-12-17 00:24:02] 📝 Incident enregistré pour le résumé quotidien : Le scraping a échoué
+[2026-12-17 06:11:30] ⚠️  Requête échouée (tentative 1/6) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search. Nouvelle tentative dans 2s.
+[2026-12-17 06:11:33] ⚠️  Requête échouée (tentative 2/6) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search. Nouvelle tentative dans 4s.
+[2026-12-17 06:11:37] ⚠️  Requête échouée (tentative 3/6) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search. Nouvelle tentative dans 8s.
+[2026-12-17 06:11:46] ⚠️  Requête échouée (tentative 4/6) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search. Nouvelle tentative dans 16s.
+[2026-12-17 06:12:02] ⚠️  Requête échouée (tentative 5/6) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search. Nouvelle tentative dans 32s.
+[2026-12-17 06:12:34] ⚠️  Requête échouée (tentative 6/6) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search. Nouvelle tentative dans 60s.
+[2026-12-17 06:13:34] ❌ Check léger impossible avec https://trouverunlogement.lescrous.fr/tools/47/search : Échec définitif après 6 tentatives sur https://trouverunlogement.lescrous.fr/tools/47/search: 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search. Tentative de redécouverte automatique...
+[2026-12-17 06:13:35] ⚠️  Requête échouée (tentative 1/3) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/. Nouvelle tentative dans 2s.
+[2026-12-17 06:13:37] ⚠️  Requête échouée (tentative 2/3) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/. Nouvelle tentative dans 4s.
+[2026-12-17 06:13:42] ⚠️  Requête échouée (tentative 3/3) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/. Nouvelle tentative dans 8s.
+[2026-12-17 06:13:50] ❌ Redécouverte impossible non plus : Échec définitif après 3 tentatives sur https://trouverunlogement.lescrous.fr/: 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/
+[2026-12-17 06:13:50] On tente un check complet par sécurité.
+[2026-12-17 06:13:50] Récupération des annonces CROUS (toutes pages)...
+[2026-12-17 06:13:50] ⚠️  Requête échouée (tentative 1/6) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search. Nouvelle tentative dans 2s.
+[2026-12-17 06:13:52] ⚠️  Requête échouée (tentative 2/6) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search. Nouvelle tentative dans 4s.
+[2026-12-17 06:13:57] ⚠️  Requête échouée (tentative 3/6) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search. Nouvelle tentative dans 8s.
+[2026-12-17 06:14:05] ⚠️  Requête échouée (tentative 4/6) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search. Nouvelle tentative dans 16s.
+[2026-12-17 06:14:21] ⚠️  Requête échouée (tentative 5/6) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search. Nouvelle tentative dans 32s.
+[2026-12-17 06:14:54] ⚠️  Requête échouée (tentative 6/6) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search. Nouvelle tentative dans 60s.
+[2026-12-17 06:15:54] ❌ Scraping impossible avec https://trouverunlogement.lescrous.fr/tools/47/search : Échec définitif après 6 tentatives sur https://trouverunlogement.lescrous.fr/tools/47/search: 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search
+[2026-12-17 06:15:54] 🔎 Tentative de redécouverte automatique de l'URL (le CROUS a peut-être changé l'ID de l'outil)...
+[2026-12-17 06:15:54] ⚠️  Requête échouée (tentative 1/3) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/. Nouvelle tentative dans 2s.
+[2026-12-17 06:15:57] ⚠️  Requête échouée (tentative 2/3) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/. Nouvelle tentative dans 4s.
+[2026-12-17 06:16:01] ⚠️  Requête échouée (tentative 3/3) — 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/. Nouvelle tentative dans 8s.
+[2026-12-17 06:16:09] ❌ Redécouverte automatique impossible non plus : Échec définitif après 3 tentatives sur https://trouverunlogement.lescrous.fr/: 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/
+[2026-12-17 06:16:09] 📝 Incident enregistré pour le résumé quotidien : Le scraping a échoué
