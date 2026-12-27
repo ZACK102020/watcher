@@ -56,35 +56,11 @@
   },
   "alert_log": [
     {
-      "time": "2026-12-26 13:43:08",
-      "type": "scraping_echoue",
-      "subject": "Le scraping a échoué",
-      "message": "URL utilisée : https://trouverunlogement.lescrous.fr/tools/47/search\nErreur d'origine : Échec définitif après 6 tentatives sur https://trouverunlogement.lescrous.fr/tools/47/search: 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search"
-    },
-    {
-      "time": "2026-12-26 18:27:25",
-      "type": "scraping_echoue",
-      "subject": "Le scraping a échoué",
-      "message": "URL utilisée : https://trouverunlogement.lescrous.fr/tools/47/search\nErreur d'origine : Échec définitif après 6 tentatives sur https://trouverunlogement.lescrous.fr/tools/47/search: 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search"
-    },
-    {
-      "time": "2026-12-26 22:17:10",
-      "type": "scraping_echoue",
-      "subject": "Le scraping a échoué",
-      "message": "URL utilisée : https://trouverunlogement.lescrous.fr/tools/47/search\nErreur d'origine : Échec définitif après 6 tentatives sur https://trouverunlogement.lescrous.fr/tools/47/search: 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search"
-    },
-    {
-      "time": "2026-12-27 01:36:04",
-      "type": "scraping_echoue",
-      "subject": "Le scraping a échoué",
-      "message": "URL utilisée : https://trouverunlogement.lescrous.fr/tools/47/search\nErreur d'origine : Échec définitif après 6 tentatives sur https://trouverunlogement.lescrous.fr/tools/47/search: 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search"
-    },
-    {
-      "time": "2026-12-27 07:48:05",
+      "time": "2026-12-27 14:54:01",
       "type": "scraping_echoue",
       "subject": "Le scraping a échoué",
       "message": "URL utilisée : https://trouverunlogement.lescrous.fr/tools/47/search\nErreur d'origine : Échec définitif après 6 tentatives sur https://trouverunlogement.lescrous.fr/tools/47/search: 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search"
     }
   ],
-  "last_digest_date": "2026-12-26"
+  "last_digest_date": "2026-12-27"
 }
