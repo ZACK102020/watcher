@@ -56,29 +56,11 @@
   },
   "alert_log": [
     {
-      "time": "2027-01-01 10:38:19",
-      "type": "scraping_echoue",
-      "subject": "Le scraping a échoué",
-      "message": "URL utilisée : https://trouverunlogement.lescrous.fr/tools/47/search\nErreur d'origine : Échec définitif après 6 tentatives sur https://trouverunlogement.lescrous.fr/tools/47/search: 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search"
-    },
-    {
-      "time": "2027-01-01 18:32:57",
-      "type": "scraping_echoue",
-      "subject": "Le scraping a échoué",
-      "message": "URL utilisée : https://trouverunlogement.lescrous.fr/tools/47/search\nErreur d'origine : Échec définitif après 6 tentatives sur https://trouverunlogement.lescrous.fr/tools/47/search: 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search"
-    },
-    {
-      "time": "2027-01-02 00:04:29",
-      "type": "scraping_echoue",
-      "subject": "Le scraping a échoué",
-      "message": "URL utilisée : https://trouverunlogement.lescrous.fr/tools/47/search\nErreur d'origine : Échec définitif après 6 tentatives sur https://trouverunlogement.lescrous.fr/tools/47/search: 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search"
-    },
-    {
-      "time": "2027-01-02 05:55:47",
+      "time": "2027-01-02 12:47:00",
       "type": "scraping_echoue",
       "subject": "Le scraping a échoué",
       "message": "URL utilisée : https://trouverunlogement.lescrous.fr/tools/47/search\nErreur d'origine : Échec définitif après 6 tentatives sur https://trouverunlogement.lescrous.fr/tools/47/search: 503 Server Error: Service Unavailable for url: https://trouverunlogement.lescrous.fr/tools/47/search"
     }
   ],
-  "last_digest_date": "2027-01-01"
+  "last_digest_date": "2027-01-02"
 }
